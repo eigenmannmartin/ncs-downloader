@@ -1,0 +1,9 @@
+{
+	"name": "NCS",
+  	"dockerComposeFile": "docker-compose.yaml",
+	"workspaceFolder": "/workspace",
+	"service": "app",
+	"postCreateCommand": "pip3 install --break-system-package selenium" ,
+	"forwardPorts": [4444],
+  	"shutdownAction": "stopCompose"
+}
